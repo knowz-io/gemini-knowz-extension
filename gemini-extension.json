@@ -1,6 +1,6 @@
 {
   "name": "knowz",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search, ask, browse, and save to your Knowz knowledge vaults from Gemini CLI via the hosted Knowz MCP server.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
