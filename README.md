@@ -15,6 +15,7 @@ On first use, Gemini CLI opens your browser to sign in to Knowz (OAuth 2.1 with 
 - **MCP Server:** `https://mcp.knowz.io/mcp` (Streamable HTTP, MCP `2024-11-05` through `2026-07-28`)
 - **Context:** `GEMINI.md`
 - **Skills:**
+  - `knowz-setup` — optional project guidance and verification
   - `knowz-search` — semantic search across vaults
   - `knowz-ask` — grounded Q&A with cited sources
   - `knowz-browse` — inspect vaults, contents, and topics

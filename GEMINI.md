@@ -4,6 +4,8 @@ This Gemini CLI extension connects to the hosted Knowz MCP server (`https://mcp.
 
 ## Available Skills
 
+- `knowz-setup` — Check connectivity and choose optional project guidance or verification reminders with Knowz CLI 0.5.17+
+
 - `knowz-search` — Semantic search across your Knowz vaults (read-only)
 - `knowz-ask` — Grounded Q&A with citations against your vaults (read-only)
 - `knowz-browse` — Explore vaults, topics, contents, and recent activity (read-only)
